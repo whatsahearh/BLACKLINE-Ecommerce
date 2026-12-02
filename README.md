@@ -1,9 +1,41 @@
-# BLACKLINE — Automotive Accessories
+# BLACKLINE — Automotive E-commerce Website
 
-A front-end e-commerce demo built with HTML, CSS and JavaScript. Includes a product catalog, search, sorting, shopping cart and demo checkout. No real payments or order submission.
+A modern automotive accessories store with a premium black and white design, interactive product catalog, and shopping cart.
 
-## Run locally
-Open `index.html` in your browser or run `python3 -m http.server 8000` from this folder.
+## 🌐 Live Demo
 
-## Demo video
-https://youtu.be/Qd1zc-CcsKM
+[Open BLACKLINE Website](https://whatsahearh.github.io/BLACKLINE-Ecommerce/)
+
+## 🎬 Video Demonstration
+
+[Watch on YouTube](https://youtu.be/Qd1zc-CcsKM)
+
+## ✨ Features
+
+- Modern automotive design
+- Responsive layout
+- Interactive product catalog
+- Product search and filtering
+- Price sorting
+- Shopping cart
+- Product customization options
+- Demo checkout
+- Smooth animations
+
+## 🛠 Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 📌 About the Project
+
+A demonstration e-commerce website designed for automotive businesses and online stores.
+
+The design, product catalog, branding, colors, and functionality can be customized for individual business needs.
+
+This is a portfolio project. Real payments and order processing are not connected.
+
+## 👨‍💻 Developer
+
+Denys Hurov | whatsahearh
